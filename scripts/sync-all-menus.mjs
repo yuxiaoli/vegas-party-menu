@@ -1,6 +1,7 @@
-import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { tmpdir } from 'node:os';
 import { randomUUID } from 'node:crypto';
 import { syncCalendar } from './menu-calendar.mjs';
 
@@ -46,12 +47,50 @@ export async function syncAllMenus({ menuPath = 'data/menu.json', calendarPath =
   }
 }
 
+export function calendarIds(snapshot) {
+  if (!Array.isArray(snapshot?.events) || snapshot.events.some(e => !e || typeof e.id !== 'string' || !e.id)) return null;
+  const ids = new Set(snapshot.events.map(e => e.id));
+  return ids.size === snapshot.events.length ? ids : null;
+}
+
+export function scanCounts(before, after) {
+  const old = calendarIds(before), current = calendarIds(after);
+  return {
+    new_items: old && current ? [...current].filter(id => !old.has(id)).length : null,
+    total_items: current?.size ?? null,
+  };
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const root = fileURLToPath(new URL('../', import.meta.url));
+  const started = new Date(), tick = process.hrtime.bigint(), scanOnly = process.argv.includes('--scan-only');
+  const record = { source: 'half-saints', started_at: started.toISOString(), mode: scanOnly ? 'scan_only' : 'sync', status: 'failed', new_items: null, total_items: null };
+  let work;
   try {
-    const { menu, calendar } = await syncAllMenus();
+    const calendarPath = resolve(root, 'data/calendar.json');
+    let before;
+    try { before = JSON.parse(await readFile(calendarPath, 'utf8')); } catch { /* no usable baseline */ }
+    if (scanOnly) work = await mkdtemp(resolve(tmpdir(), 'vegas-menu-scan-'));
+    const paths = scanOnly ? { menuPath: resolve(work, 'menu.json'), calendarPath: resolve(work, 'calendar.json') }
+      : { menuPath: resolve(root, 'data/menu.json'), calendarPath };
+    const { menu, calendar } = await syncAllMenus(paths);
+    Object.assign(record, scanCounts(before, calendar), { status: 'success' });
     console.log(`Collected ${calendar.menus.length} menus once: ${calendar.events.length} calendar listings and ${menu.events.length} current-menu listings.`);
   } catch (error) {
     console.error(`Menu synchronization failed; do not publish partial output: ${error.message}`);
     process.exitCode = 1;
+  } finally {
+    record.finished_at = new Date().toISOString();
+    record.duration_ms = Number((process.hrtime.bigint() - tick) / 1000000n);
+    const logs = resolve(root, 'logs');
+    await mkdir(logs, { recursive: true });
+    const target = resolve(logs, started.toISOString().replaceAll(':', '').replaceAll('.', '') + '-' + randomUUID() + '.json');
+    try {
+      await writeFile(target + '.tmp', JSON.stringify(record, null, 2) + '\n', 'utf8');
+      await rename(target + '.tmp', target);
+    } finally {
+      await rm(target + '.tmp', { force: true });
+      if (work) await rm(work, { recursive: true, force: true });
+    }
   }
 }

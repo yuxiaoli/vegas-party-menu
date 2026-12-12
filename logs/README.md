@@ -1,0 +1,1 @@
+One UTC-named JSON per actual collection. Incremental counts compare unique calendar event IDs against the accepted calendar; an unknown baseline has a null new count. Use the manual **Scan Vegas menus without publication** workflow for an incremental candidate without changing either live snapshot. The final step commits only the new log to the existing default branch.
