@@ -1,7 +1,7 @@
 {
   "sourceUrl": "https://halfsaintvegas.com/pages/this-weeks-party-menu",
-  "fetchedAt": "2026-12-10T07:42:35.409Z",
-  "weekEnding": "2026-12-13",
+  "fetchedAt": "2026-12-17T00:18:51.258Z",
+  "weekEnding": "2026-12-20",
   "sections": [
     {
       "title": "Introduction",
@@ -28,13 +28,13 @@
       "blocks": [
         "LAVO BRUNCH @PALAZZO",
         "Girls and guys free. Girls open bar free drinks 1pm - 2pm",
-        "Saturday, 12/12 – HipHop/Top40s",
+        "Saturday, 12/19 – HipHop/Top40s",
         "MARQUEE DOME @COSMOPOLITAN",
         "Girls and guys free. Girls open bar free drinks 1pm - 2pm",
-        "Thursday, 12/10 – HipHop/Top40s",
-        "Friday, 12/11 – LMC + Trick Babies - House",
-        "Saturday, 12/12 – DISCIP",
-        "Sunday, 12/13 – DJ Puffy - HipHop"
+        "Thursday, 12/17 – HipHop/Top40s",
+        "Friday, 12/18 – Kuta & Keon - House",
+        "Saturday, 12/19 – Vice - HipHop",
+        "Sunday, 12/20 – Crespo - HipHop"
       ]
     },
     {
@@ -42,48 +42,39 @@
       "blocks": [
         "TAO @VENETIAN",
         "Girls and guys free. Girls open bar free drinks 1130pm - 1230am",
-        "Thursday, 12/10 – Maria Romano - HipHop Party",
-        "Friday, 12/11 – Joe Maz - HipHop Party",
-        "Saturday, 12/12 – Beatbreaker - HipHop Party",
-        "Sunday, 12/13 – DJ Franzen - HipHop Party",
+        "Thursday, 12/17 – Mike Attack - HipHop Party",
+        "Friday, 12/18 – DJ Buza - HipHop Party",
+        "Saturday, 12/19 – DJ Shift - HipHop Party",
+        "Sunday, 12/20 – DJ Franzen - HipHop Party",
         "GHOSTBAR ROOFTOP @PALMS",
         "Located on the 55th Floor. Girls and guys free. Girls 1 free drink ticket",
-        "Wednesday, 12/9 – RnB & HipHop",
-        "Thursday, 12/10 – RnB & HipHop",
-        "Friday, 12/11 – RnB & HipHop",
-        "Saturday, 12/12 – RnB & HipHop",
-        "ZOUK @RESORTSWORLD",
-        "Girls and guys free",
-        "Friday, 12/11 – DJ Diesel",
-        "Saturday, 12/12 – Don Toliver",
-        "XS @ENCORE",
-        "Girls and guys free",
-        "Friday, 12/11 – Marshmello",
-        "Saturday, 12/12 – Diplo",
+        "Wednesday, 12/16 – RnB & HipHop",
+        "Thursday, 12/17 – RnB & HipHop",
+        "Friday, 12/18 – RnB & HipHop",
+        "Saturday, 12/19 – RnB & HipHop",
         "LIV @FONTAINEBLEAU",
         "Girls and guys free with early arrival. Girls open bar free drinks till 1230am",
-        "Friday, 12/11 – Layton Giordani",
-        "Saturday, 12/12 – Dom Dolla",
-        "Sunday, 12/13 – Knolldoll",
+        "Friday, 12/18 – Four Color Zack",
+        "Saturday, 12/19 – Sam Feldt",
         "MARQUEE @COSMOPOLITAN",
         "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Monday/Friday",
-        "Monday, 12/7 – HipHop Party",
-        "Wednesday, 12/9 – L'Core - EDM",
-        "Friday, 12/11 – Beatbreaker - HipHop",
-        "Saturday, 12/12 – Ne-Yo",
+        "Monday, 12/14 – Justin Credible - HipHop",
+        "Wednesday, 12/16 – Escobar - EDM",
+        "Friday, 12/18 – Lema - House/Techno",
+        "Saturday, 12/19 – Mike Attack - HipHop",
         "HAKKASAN @MGM",
         "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Thurs-Sat",
-        "Wednesday, 12/9 – R&B Party",
-        "Thursday, 12/10 – Eric D-Lux - HipHop",
-        "Friday, 12/11 – DJ Five - Open Format",
-        "Saturday, 12/12 – Justin Credible - HipHop",
+        "Wednesday, 12/16 – R&B Party",
+        "Thursday, 12/17 – Dre Sinatra - HipHop",
+        "Friday, 12/18 – DJ E-Rock - HipHop",
+        "Saturday, 12/19 – Nitrane",
         "OMNIA @CAESARSPALACE",
         "Girls and guys free with early arrival",
-        "Tuesday, 12/8 – HipHop/Top40",
-        "Thursday, 12/10 – HipHop/Top40",
-        "Friday, 12/11 – Twinsick",
-        "Saturday, 12/12 – Alesso",
-        "Sunday, 12/13 – Deseo Latin Sundays"
+        "Tuesday, 12/15 – Rob Guson - EDM",
+        "Thursday, 12/17 – HipHop/Top40",
+        "Friday, 12/18 – Steve Aoki",
+        "Saturday, 12/19 – Illenium",
+        "Sunday, 12/20 – Deseo Latin Sundays"
       ]
     },
     {
@@ -136,11 +127,14 @@
       "title": "UPCOMING EVENTS",
       "blocks": [
         "DECEMBER",
-        "Week Ending 12-13-26",
         "Week Ending 12-20-26",
         "Week Ending 12-27-26",
         "JANUARY",
-        "Week Ending 01-02-27 (NYE)"
+        "Week Ending 01-03-27 (NYE)",
+        "Week Ending 01-10-27",
+        "Week Ending 01-17-27",
+        "Week Ending 01-24-27",
+        "Week Ending 01-31-27"
       ]
     }
   ],
@@ -149,231 +143,196 @@
       "section": "Dayclubs",
       "venue": "LAVO BRUNCH @PALAZZO",
       "details": "Girls and guys free. Girls open bar free drinks 1pm - 2pm",
-      "dateText": "Saturday, 12/12",
+      "dateText": "Saturday, 12/19",
       "description": "HipHop/Top40s"
     },
     {
       "section": "Dayclubs",
       "venue": "MARQUEE DOME @COSMOPOLITAN",
       "details": "Girls and guys free. Girls open bar free drinks 1pm - 2pm",
-      "dateText": "Thursday, 12/10",
+      "dateText": "Thursday, 12/17",
       "description": "HipHop/Top40s"
     },
     {
       "section": "Dayclubs",
       "venue": "MARQUEE DOME @COSMOPOLITAN",
       "details": "Girls and guys free. Girls open bar free drinks 1pm - 2pm",
-      "dateText": "Friday, 12/11",
-      "description": "LMC + Trick Babies - House"
+      "dateText": "Friday, 12/18",
+      "description": "Kuta & Keon - House"
     },
     {
       "section": "Dayclubs",
       "venue": "MARQUEE DOME @COSMOPOLITAN",
       "details": "Girls and guys free. Girls open bar free drinks 1pm - 2pm",
-      "dateText": "Saturday, 12/12",
-      "description": "DISCIP"
+      "dateText": "Saturday, 12/19",
+      "description": "Vice - HipHop"
     },
     {
       "section": "Dayclubs",
       "venue": "MARQUEE DOME @COSMOPOLITAN",
       "details": "Girls and guys free. Girls open bar free drinks 1pm - 2pm",
-      "dateText": "Sunday, 12/13",
-      "description": "DJ Puffy - HipHop"
+      "dateText": "Sunday, 12/20",
+      "description": "Crespo - HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "TAO @VENETIAN",
       "details": "Girls and guys free. Girls open bar free drinks 1130pm - 1230am",
-      "dateText": "Thursday, 12/10",
-      "description": "Maria Romano - HipHop Party"
+      "dateText": "Thursday, 12/17",
+      "description": "Mike Attack - HipHop Party"
     },
     {
       "section": "Nightclubs",
       "venue": "TAO @VENETIAN",
       "details": "Girls and guys free. Girls open bar free drinks 1130pm - 1230am",
-      "dateText": "Friday, 12/11",
-      "description": "Joe Maz - HipHop Party"
+      "dateText": "Friday, 12/18",
+      "description": "DJ Buza - HipHop Party"
     },
     {
       "section": "Nightclubs",
       "venue": "TAO @VENETIAN",
       "details": "Girls and guys free. Girls open bar free drinks 1130pm - 1230am",
-      "dateText": "Saturday, 12/12",
-      "description": "Beatbreaker - HipHop Party"
+      "dateText": "Saturday, 12/19",
+      "description": "DJ Shift - HipHop Party"
     },
     {
       "section": "Nightclubs",
       "venue": "TAO @VENETIAN",
       "details": "Girls and guys free. Girls open bar free drinks 1130pm - 1230am",
-      "dateText": "Sunday, 12/13",
+      "dateText": "Sunday, 12/20",
       "description": "DJ Franzen - HipHop Party"
     },
     {
       "section": "Nightclubs",
       "venue": "GHOSTBAR ROOFTOP @PALMS",
       "details": "Located on the 55th Floor. Girls and guys free. Girls 1 free drink ticket",
-      "dateText": "Wednesday, 12/9",
+      "dateText": "Wednesday, 12/16",
       "description": "RnB & HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "GHOSTBAR ROOFTOP @PALMS",
       "details": "Located on the 55th Floor. Girls and guys free. Girls 1 free drink ticket",
-      "dateText": "Thursday, 12/10",
+      "dateText": "Thursday, 12/17",
       "description": "RnB & HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "GHOSTBAR ROOFTOP @PALMS",
       "details": "Located on the 55th Floor. Girls and guys free. Girls 1 free drink ticket",
-      "dateText": "Friday, 12/11",
+      "dateText": "Friday, 12/18",
       "description": "RnB & HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "GHOSTBAR ROOFTOP @PALMS",
       "details": "Located on the 55th Floor. Girls and guys free. Girls 1 free drink ticket",
-      "dateText": "Saturday, 12/12",
+      "dateText": "Saturday, 12/19",
       "description": "RnB & HipHop"
     },
     {
       "section": "Nightclubs",
-      "venue": "ZOUK @RESORTSWORLD",
-      "details": "Girls and guys free",
-      "dateText": "Friday, 12/11",
-      "description": "DJ Diesel"
-    },
-    {
-      "section": "Nightclubs",
-      "venue": "ZOUK @RESORTSWORLD",
-      "details": "Girls and guys free",
-      "dateText": "Saturday, 12/12",
-      "description": "Don Toliver"
-    },
-    {
-      "section": "Nightclubs",
-      "venue": "XS @ENCORE",
-      "details": "Girls and guys free",
-      "dateText": "Friday, 12/11",
-      "description": "Marshmello"
-    },
-    {
-      "section": "Nightclubs",
-      "venue": "XS @ENCORE",
-      "details": "Girls and guys free",
-      "dateText": "Saturday, 12/12",
-      "description": "Diplo"
+      "venue": "LIV @FONTAINEBLEAU",
+      "details": "Girls and guys free with early arrival. Girls open bar free drinks till 1230am",
+      "dateText": "Friday, 12/18",
+      "description": "Four Color Zack"
     },
     {
       "section": "Nightclubs",
       "venue": "LIV @FONTAINEBLEAU",
       "details": "Girls and guys free with early arrival. Girls open bar free drinks till 1230am",
-      "dateText": "Friday, 12/11",
-      "description": "Layton Giordani"
-    },
-    {
-      "section": "Nightclubs",
-      "venue": "LIV @FONTAINEBLEAU",
-      "details": "Girls and guys free with early arrival. Girls open bar free drinks till 1230am",
-      "dateText": "Saturday, 12/12",
-      "description": "Dom Dolla"
-    },
-    {
-      "section": "Nightclubs",
-      "venue": "LIV @FONTAINEBLEAU",
-      "details": "Girls and guys free with early arrival. Girls open bar free drinks till 1230am",
-      "dateText": "Sunday, 12/13",
-      "description": "Knolldoll"
+      "dateText": "Saturday, 12/19",
+      "description": "Sam Feldt"
     },
     {
       "section": "Nightclubs",
       "venue": "MARQUEE @COSMOPOLITAN",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Monday/Friday",
-      "dateText": "Monday, 12/7",
-      "description": "HipHop Party"
+      "dateText": "Monday, 12/14",
+      "description": "Justin Credible - HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "MARQUEE @COSMOPOLITAN",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Monday/Friday",
-      "dateText": "Wednesday, 12/9",
-      "description": "L'Core - EDM"
+      "dateText": "Wednesday, 12/16",
+      "description": "Escobar - EDM"
     },
     {
       "section": "Nightclubs",
       "venue": "MARQUEE @COSMOPOLITAN",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Monday/Friday",
-      "dateText": "Friday, 12/11",
-      "description": "Beatbreaker - HipHop"
+      "dateText": "Friday, 12/18",
+      "description": "Lema - House/Techno"
     },
     {
       "section": "Nightclubs",
       "venue": "MARQUEE @COSMOPOLITAN",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Monday/Friday",
-      "dateText": "Saturday, 12/12",
-      "description": "Ne-Yo"
+      "dateText": "Saturday, 12/19",
+      "description": "Mike Attack - HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "HAKKASAN @MGM",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Thurs-Sat",
-      "dateText": "Wednesday, 12/9",
+      "dateText": "Wednesday, 12/16",
       "description": "R&B Party"
     },
     {
       "section": "Nightclubs",
       "venue": "HAKKASAN @MGM",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Thurs-Sat",
-      "dateText": "Thursday, 12/10",
-      "description": "Eric D-Lux - HipHop"
+      "dateText": "Thursday, 12/17",
+      "description": "Dre Sinatra - HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "HAKKASAN @MGM",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Thurs-Sat",
-      "dateText": "Friday, 12/11",
-      "description": "DJ Five - Open Format"
+      "dateText": "Friday, 12/18",
+      "description": "DJ E-Rock - HipHop"
     },
     {
       "section": "Nightclubs",
       "venue": "HAKKASAN @MGM",
       "details": "Girls and guys free. Girls drink tickets Wednesday; open bar free drinks 1130pm - 1230am Thurs-Sat",
-      "dateText": "Saturday, 12/12",
-      "description": "Justin Credible - HipHop"
+      "dateText": "Saturday, 12/19",
+      "description": "Nitrane"
     },
     {
       "section": "Nightclubs",
       "venue": "OMNIA @CAESARSPALACE",
       "details": "Girls and guys free with early arrival",
-      "dateText": "Tuesday, 12/8",
+      "dateText": "Tuesday, 12/15",
+      "description": "Rob Guson - EDM"
+    },
+    {
+      "section": "Nightclubs",
+      "venue": "OMNIA @CAESARSPALACE",
+      "details": "Girls and guys free with early arrival",
+      "dateText": "Thursday, 12/17",
       "description": "HipHop/Top40"
     },
     {
       "section": "Nightclubs",
       "venue": "OMNIA @CAESARSPALACE",
       "details": "Girls and guys free with early arrival",
-      "dateText": "Thursday, 12/10",
-      "description": "HipHop/Top40"
+      "dateText": "Friday, 12/18",
+      "description": "Steve Aoki"
     },
     {
       "section": "Nightclubs",
       "venue": "OMNIA @CAESARSPALACE",
       "details": "Girls and guys free with early arrival",
-      "dateText": "Friday, 12/11",
-      "description": "Twinsick"
+      "dateText": "Saturday, 12/19",
+      "description": "Illenium"
     },
     {
       "section": "Nightclubs",
       "venue": "OMNIA @CAESARSPALACE",
       "details": "Girls and guys free with early arrival",
-      "dateText": "Saturday, 12/12",
-      "description": "Alesso"
-    },
-    {
-      "section": "Nightclubs",
-      "venue": "OMNIA @CAESARSPALACE",
-      "details": "Girls and guys free with early arrival",
-      "dateText": "Sunday, 12/13",
+      "dateText": "Sunday, 12/20",
       "description": "Deseo Latin Sundays"
     },
     {
@@ -429,20 +388,32 @@
       "url": "https://booketing.com/microsite/pn/"
     },
     {
-      "text": "Week Ending 12-13-26",
-      "url": "https://halfsaintvegas.com/pages/this-weeks-party-menu"
-    },
-    {
       "text": "Week Ending 12-20-26",
-      "url": "https://halfsaintvegas.com/pages/we-12-20-26-party-menu"
+      "url": "https://halfsaintvegas.com/pages/this-weeks-party-menu"
     },
     {
       "text": "Week Ending 12-27-26",
       "url": "https://halfsaintvegas.com/pages/we-12-27-26-party-menu"
     },
     {
-      "text": "Week Ending 01-02-27 (NYE)",
+      "text": "Week Ending 01-03-27 (NYE)",
       "url": "https://halfsaintvegas.com/pages/we-01-02-27-party-menu-nye"
+    },
+    {
+      "text": "Week Ending 01-10-27",
+      "url": "https://halfsaintvegas.com/pages/we-01-03-27-party-menu"
+    },
+    {
+      "text": "Week Ending 01-17-27",
+      "url": "https://halfsaintvegas.com/pages/we-01-17-27-party-menu"
+    },
+    {
+      "text": "Week Ending 01-24-27",
+      "url": "https://halfsaintvegas.com/pages/we-01-24-27-party-menu"
+    },
+    {
+      "text": "Week Ending 01-31-27",
+      "url": "https://halfsaintvegas.com/pages/we-01-31-27-party-menu"
     }
   ]
 }
